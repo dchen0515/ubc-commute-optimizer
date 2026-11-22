@@ -1,9 +1,8 @@
-<<<<<<< HEAD
 .venv/
 data/
 .env
 .ipynb_checkpoints/
-=======
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -222,4 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
->>>>>>> 9a7af867597bf4c6a15d121c085e170ac7c5ea20
+
+# Project data (GTFS downloads, re-downloadable)
+data/
